@@ -14,4 +14,3 @@ Systems engineer from Mexico, based in Poland. I build my own products, directin
 
 ---
 
-**En español:** Soy Jorge, firmo como Lake Nichts. Ingeniero en sistemas, mexicano, vivo en Polonia. Construyo mis propios productos dirigiendo a una IA. Pienso y trabajo en español; mis proyectos nacen para México y para quien los quiera usar en cualquier lugar.
